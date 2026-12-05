@@ -108,3 +108,13 @@ footer{background:var(--dark);color:#a9c8c3;margin-top:30px;padding:34px 0 18px}
  .app[data-view="list"] .pane{display:none}.app[data-view="chat"] .side{display:none}
  .back{display:block}.msgs{padding:12px 10px}.m{max-width:86%}.comp{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))}}
 @media(max-width:380px){.logo{font-size:1.3rem}.hero h1{font-size:2.1rem}.phead h1{font-size:1.6rem}}
+
+/* ===== FIT THE CHAT TO THE SCREEN (desktop and laptop) ===== */
+.so{border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:999px;padding:6px 12px;font:inherit;font-size:.8rem;cursor:pointer;flex:none}
+.so:hover{background:var(--line);color:var(--ink)}
+#p-chats .phead{min-height:96px;margin:14px 0 14px}
+#p-chats .phead h1{padding:16px 22px;font-size:clamp(1.5rem,4vw,2.2rem)}
+@media(min-width:781px){
+  .app{height:calc(100vh - 215px);height:calc(100dvh - 215px);min-height:440px;max-height:760px;margin-bottom:20px}
+}
+.m .k{font-size:.82rem;font-weight:700}.m .k.read{color:#34b7f1}

@@ -87,7 +87,7 @@ function openChat(id){
   cur=id;S.chats[id].unread=0;replyTo=null;pending=null;menuFor=null;save();
   var c=C(id);$("chAv").outerHTML=av(c.name).replace("<i ",'<i id="chAv" ');$("chName").textContent=c.name;
   $("rp").hidden=true;$("pv").hidden=true;$("emo").hidden=true;showPane();drawHead();drawMsgs(true);drawList();
-  if(window.innerWidth>780)$("text").focus();
+  if(window.innerWidth>780)$("text").focus({preventScroll:true});
 }
 function drawHead(){if(!cur)return;var c=C(cur);$("chSub").textContent=typing[cur]?(c.group?typing[cur]+" is typing…":"typing…"):(c.group?c.members.join(", ")+", You":c.status)}
 function ticks(m){if(m.from!=="me"||m.deleted)return "";var s=m.status||"sent";return '<span class="k'+(s==="read"?' read':'')+'" aria-label="'+s+'">'+(s==="sent"?"✓":"✓✓")+'</span>'}
